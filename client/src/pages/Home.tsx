@@ -220,48 +220,6 @@ export default function Home() {
       {/* Wave Divider */}
       <div className="wave-divider"></div>
 
-      {/* Technology Section */}
-      <section id="technology" className="py-20">
-        <div className="container mx-auto px-4">
-          <h2 className="text-4xl font-bold mb-12">{t.builtOnModern}</h2>
-          <div className="grid md:grid-cols-2 gap-12 items-center">
-            <div>
-              <img 
-                src="https://d2xsxph8kpxj0f.cloudfront.net/310419663030816121/cskiKSwKZ7a4oDETY7KpWS/agriloop_iot_sensor_device_0b614427.png" 
-                alt="IoT Sensor Device" 
-                className="rounded-lg shadow-lg w-full"
-              />
-            </div>
-            <div>
-              <p className="text-lg text-foreground/80 mb-6 leading-relaxed">
-                {t.builtOnModernDesc}
-              </p>
-              <ul className="space-y-3">
-                <li className="flex items-center gap-3">
-                  <div className="w-2 h-2 bg-accent rounded-full"></div>
-                  <span>{t.advancedIoT}</span>
-                </li>
-                <li className="flex items-center gap-3">
-                  <div className="w-2 h-2 bg-accent rounded-full"></div>
-                  <span>{t.machineLearning}</span>
-                </li>
-                <li className="flex items-center gap-3">
-                  <div className="w-2 h-2 bg-accent rounded-full"></div>
-                  <span>{t.realtimeData}</span>
-                </li>
-                <li className="flex items-center gap-3">
-                  <div className="w-2 h-2 bg-accent rounded-full"></div>
-                  <span>{t.mobileWeb}</span>
-                </li>
-              </ul>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      {/* Wave Divider */}
-      <div className="wave-divider"></div>
-
       {/* Sensor Integration Section */}
       <section className="py-20 bg-secondary/10">
         <div className="container mx-auto px-4">
@@ -304,6 +262,48 @@ export default function Home() {
       {/* Wave Divider */}
       <div className="wave-divider"></div>
 
+      {/* Technology Section */}
+      <section id="technology" className="py-20">
+        <div className="container mx-auto px-4">
+          <h2 className="text-4xl font-bold mb-12">{t.realtime}</h2>
+          <div className="grid md:grid-cols-2 gap-12 items-center">
+            <div>
+              <img
+                src="https://d2xsxph8kpxj0f.cloudfront.net/310419663030816121/cskiKSwKZ7a4oDETY7KpWS/agritech_iot_sensors_348183ae.png"
+                alt="Analytics Dashboard"
+                className="rounded-lg shadow-lg w-full"
+              />
+            </div>
+            <div>
+              <p className="text-lg text-foreground/80 mb-6 leading-relaxed">
+                {t.realtimeDesc}
+              </p>
+              <ul className="space-y-3">
+                <li className="flex items-center gap-3">
+                  <div className="w-2 h-2 bg-accent rounded-full"></div>
+                  <span>{t.soilTracking}</span>
+                </li>
+                <li className="flex items-center gap-3">
+                  <div className="w-2 h-2 bg-accent rounded-full"></div>
+                  <span>{t.cropHealth}</span>
+                </li>
+                <li className="flex items-center gap-3">
+                  <div className="w-2 h-2 bg-accent rounded-full"></div>
+                  <span>{t.diseaseAlerts}</span>
+                </li>
+                <li className="flex items-center gap-3">
+                  <div className="w-2 h-2 bg-accent rounded-full"></div>
+                  <span>{t.irrigationScheduling}</span>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Wave Divider */}
+      <div className="wave-divider"></div>
+
       {/* Impact Section */}
       <section id="impact" className="py-20 bg-primary text-primary-foreground">
         <div className="container mx-auto px-4">
@@ -332,38 +332,38 @@ export default function Home() {
       {/* Wave Divider */}
       <div className="wave-divider"></div>
 
-      {/* Analytics Dashboard Section */}
+      {/* Built on Modern Technology Section */}
       <section className="py-20">
         <div className="container mx-auto px-4">
-          <h2 className="text-4xl font-bold mb-12">{t.realtime}</h2>
+          <h2 className="text-4xl font-bold mb-12">{t.builtOnModern}</h2>
           <div className="grid md:grid-cols-2 gap-12 items-center">
             <div>
-              <img 
-                src="https://d2xsxph8kpxj0f.cloudfront.net/310419663030816121/cskiKSwKZ7a4oDETY7KpWS/agritech_iot_sensors_348183ae.png" 
-                alt="Analytics Dashboard" 
+              <img
+                src="https://d2xsxph8kpxj0f.cloudfront.net/310419663030816121/cskiKSwKZ7a4oDETY7KpWS/agriloop_iot_sensor_device_0b614427.png"
+                alt="IoT Sensor Device"
                 className="rounded-lg shadow-lg w-full"
               />
             </div>
             <div>
               <p className="text-lg text-foreground/80 mb-6 leading-relaxed">
-                {t.realtimeDesc}
+                {t.builtOnModernDesc}
               </p>
               <ul className="space-y-3">
                 <li className="flex items-center gap-3">
                   <div className="w-2 h-2 bg-accent rounded-full"></div>
-                  <span>{t.soilTracking}</span>
+                  <span>{t.advancedIoT}</span>
                 </li>
                 <li className="flex items-center gap-3">
                   <div className="w-2 h-2 bg-accent rounded-full"></div>
-                  <span>{t.cropHealth}</span>
+                  <span>{t.machineLearning}</span>
                 </li>
                 <li className="flex items-center gap-3">
                   <div className="w-2 h-2 bg-accent rounded-full"></div>
-                  <span>{t.diseaseAlerts}</span>
+                  <span>{t.realtimeData}</span>
                 </li>
                 <li className="flex items-center gap-3">
                   <div className="w-2 h-2 bg-accent rounded-full"></div>
-                  <span>{t.irrigationScheduling}</span>
+                  <span>{t.mobileWeb}</span>
                 </li>
               </ul>
             </div>
